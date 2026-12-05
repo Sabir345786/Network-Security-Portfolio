@@ -1,0 +1,33 @@
+# Week 5 - Web Security
+
+## Objective
+
+To understand web application vulnerabilities
+and automated vulnerability scanning using Wapiti.
+
+## Tools Used
+
+- Python
+- Wapiti
+- Google Gruyere
+
+## Vulnerabilities Studied
+
+- SQL Injection
+- Cross-Site Scripting (XSS)
+- Command Injection
+- File Inclusion
+- Insecure File Uploads
+- Server-Side Request Forgery (SSRF)
+
+## Ethical Considerations
+
+Vulnerability scanning must only be performed
+on authorised testing environments.
+
+## Practical Work
+
+The practical involves installing Wapiti,
+performing an authorised vulnerability scan,
+generating an HTML report and displaying
+the results using Python.
