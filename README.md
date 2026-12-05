@@ -1,5 +1,6 @@
 # Network-Security-Portfolio
 A weekly portfolio documenting practical work and exercises Networks and Systems Security.
+
 Disclaimer: I created this repository to bring all my portfolio work together in one place so it could be made easy to follow and review. The upload dates do not reflect when the work was originally completed.
 
 # Week 1 – Python Fundamentals
