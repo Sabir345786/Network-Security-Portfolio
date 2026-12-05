@@ -17,4 +17,4 @@ This week introduces the fundamentals of Python programming, including basic mat
 Completed exercises, Python code and evidence of program outputs will be documented in this folder.
 
 ## Reflection
-To be completed after finishing the practical exercises.
+This week's practical exercises helped me develop my understanding of Python fundamentals, including arithmetic operations, data types, conditional statements, loops and functions. I learned how these concepts can be used to process information, automate repetitive tasks and make decisions within a program.
